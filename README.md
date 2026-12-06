@@ -113,7 +113,7 @@ W domyślnej procedurze `align` wykonano pięć cykli odrzucania odstających pa
 
 ### Wizualizacja nałożonych struktur
 
-![Nałożenie oryginalnej i odbudowanej struktury RNA w PyMOL](nalozenie_struktur.png)
+![Nałożenie oryginalnej i odbudowanej struktury RNA w PyMOL](Nalozenie_struktur.png)
 
 ## 6. Przyczyny różnic i wnioski
 
